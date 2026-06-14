@@ -4,8 +4,8 @@
    ============================================================ */
 const CONFIG = {
   name: "sell",
-  dateLabel: "JUNE 10",
-  stamp: "June 10",
+  dateLabel: "16 JUNI",
+  stamp: "16 Juni",
   // kode rahasia (jumlah angka = jumlah titik di layar = 6). clue: tanggal spesial
   password: "2804",
 
